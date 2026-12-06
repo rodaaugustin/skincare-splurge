@@ -31,7 +31,9 @@ from both the pricing side and the science side. Use the sidebar to the left to 
                  
 2. **Skincare Chat**: Ask GlowGuide, our AI skincare assistant, general questions about ingredients, skin types, and why some products cost more than others.
 
-3. **Skincare Agent**: Coming in Lab 4!
+3. **Skincare Agent**: Ask our AI shopping assistant to look up real moisturizer prices, find products for your skin type,
+                       compare two moisturizers, or play a budget-vs-splurge matchup, using our Sephora data.
+
 """)
 
 
